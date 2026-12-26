@@ -2,6 +2,7 @@
 
 Excel dashboard analyzing bike purchase behavior for 1,000 customers.
 
+## Version 1: Excel Only
 ![Dashboard](dashboard.PNG)
 
 ## Tools Used
@@ -18,3 +19,13 @@ Excel dashboard analyzing bike purchase behavior for 1,000 customers.
 
 ## Files
 - Bike_Sales_Dashboard.xlsx - full interactive dashboard
+
+
+## Version 2: SQL + Excel (Final)
+
+Rebuilt the project using SQL for data cleaning and analysis, then Excel for the final charts and dashboard.
+
+- [Final Dashboard (PDF)](Bike_Buyers_Dashboard.pdf)
+- [Dashboard Write-up](Bike_Buyers_Dashboard_Writeup.docx)
+- [SQL Project](sql_bike_project.sqbpro)
+- [Excel Charts](sql_bike_project_charts.xlsx)
